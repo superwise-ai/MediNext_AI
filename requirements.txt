@@ -12,7 +12,7 @@ python-dotenv==1.0.1
 streamlit-aggrid==0.3.4
 
 # Development and Testing Tools
-pytest==8.3.4
+pytest==9.0.3
 black==24.10.0
 flake8==7.1.1
 pytest-cov==6.0.0
