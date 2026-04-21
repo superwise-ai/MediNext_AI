@@ -6,7 +6,7 @@ plotly==5.24.1
 
 # HTTP and Environment
 requests==2.32.3
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 
 # AgGrid for Interactive Tables
 streamlit-aggrid==0.3.4
